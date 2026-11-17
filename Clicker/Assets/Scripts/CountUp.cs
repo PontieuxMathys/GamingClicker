@@ -8,7 +8,6 @@ public class CountUp : MonoBehaviour
     private bool isAnimating;
 
     public TMPro.TMP_Text coinText;
-    public GameObject settingsPanel;
 
     private void Start()
     {
@@ -20,7 +19,6 @@ public class CountUp : MonoBehaviour
     private void CountClick()
     {
         if (Input.GetMouseButtonDown(0)
-            && settingsPanel.activeSelf == false
             && RectTransformUtility.RectangleContainsScreenPoint(
                 GetComponent<RectTransform>(), Input.mousePosition))
         {
