@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 3f212e059dad6dac1b250ee74b8c5381
+guid: fa76d48652245df389e3c199423f3d35
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5707951045689174292
-    second: gameboy_0
+      213: 4306286444040301335
+    second: playstation1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: gameboy_0
+      name: playstation1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1000
-        height: 1000
+        width: 376
+        height: 165
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4196f99eb37b63f40800000000000000
-      internalID: 5707951045689174292
+      spriteID: 71b2a1684b003cb30800000000000000
+      internalID: 4306286444040301335
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      gameboy_0: 5707951045689174292
+      playstation1_0: 4306286444040301335
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

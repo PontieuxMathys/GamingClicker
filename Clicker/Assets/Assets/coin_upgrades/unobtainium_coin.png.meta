@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 39ed35ae1d4b900f1a9d5c3bd4600f31
+guid: a49110c3d77f943e4924da542cc4d4e5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1929188840562371602
-    second: console-arcade-dans-style-pixel-art_475147-1125-Photoroom_0
+      213: 4086639345232201546
+    second: unobtainium_coin_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: console-arcade-dans-style-pixel-art_475147-1125-Photoroom_0
+      name: unobtainium_coin_0
       rect:
         serializedVersion: 2
-        x: 184
-        y: 137
-        width: 248
-        height: 330
+        x: 0
+        y: 0
+        width: 82
+        height: 93
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 21c2e5a770bd5ca10800000000000000
-      internalID: 1929188840562371602
+      spriteID: a4743b125d8a6b830800000000000000
+      internalID: 4086639345232201546
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      console-arcade-dans-style-pixel-art_475147-1125-Photoroom_0: 1929188840562371602
+      unobtainium_coin_0: 4086639345232201546
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

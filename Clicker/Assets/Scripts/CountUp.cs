@@ -1,113 +1,293 @@
 using UnityEngine;
-using UnityEngine.UI;
-using System.Collections;
 
 public class CountUp : MonoBehaviour
 {
-    private int count;
-    private int clickPower;
-    private int price2;
-    private bool bought1;
-    private Vector3 originalScale;
-    private bool isAnimating;
+    private float count = 0;
+    private float cookiesPerSecond = 0;
+    private float timer = 0;
+    private int clickPower = 1;
+
+    private int atariPrice = 15;
+    private int megaPrice = 100;
+    private int playstationPrice = 500;
+    private int wiiPrice = 2000;
+    private int xboxPrice = 10000;
+
+    private int atariCount = 0;
+    private int megaCount = 0;
+    private int playstationCount = 0;
+    private int wiiCount = 0;
+    private int xboxCount = 0;
+
+    private bool upgrade1 = false;
+    private bool upgrade2 = false;
+    private bool upgrade3 = false;
+    private bool upgrade4 = false;
+    private bool upgrade5 = false;
+    private bool upgrade6 = false;
 
     public TMPro.TMP_Text coinText;
     public TMPro.TMP_Text cpsText;
-    public Button button1;
+
+    public TMPro.TMP_Text atariText;
+    public TMPro.TMP_Text megaText;
+    public TMPro.TMP_Text playstationText;
+    public TMPro.TMP_Text wiiText;
+    public TMPro.TMP_Text xboxText;
 
     private void Start()
     {
-        count = PlayerPrefs.GetInt("Count", 0);
-        clickPower = 1;
-        price2 = 5;
-        bought1 = false;
-        coinText.text = count.ToString();
-        originalScale = transform.localScale;
-
-        if (button1 != null)
-            button1.interactable = true;
-
-        UpdateCPS();
-    }
-
-    private void CountClick()
-    {
-        if (Input.GetMouseButtonDown(0)
-            && RectTransformUtility.RectangleContainsScreenPoint(
-                GetComponent<RectTransform>(), Input.mousePosition))
-        {
-            count += clickPower;
-            GetComponent<AudioSource>().Play();
-            SaveAndRefresh();
-            Debug.Log(count);
-
-            if (!isAnimating)
-            {
-                isAnimating = true;
-                StartCoroutine(ClickAnimation());
-            }
-        }
-    }
-
-    public void Buy1()
-    {
-        if (count >= 20 && !bought1)
-        {
-            count -= 20;
-            bought1 = true;
-            SaveAndRefresh();
-            UpdateCPS();
-            StartCoroutine(AutoClick());
-
-            if (button1 != null)
-                button1.interactable = false;
-        }
-    }
-
-    public void Buy2()
-    {
-        if (count >= price2)
-        {
-            count -= price2;
-            price2 += 5;
-            clickPower += 1;
-            SaveAndRefresh();
-            UpdateCPS();
-        }
-    }
-
-    private IEnumerator AutoClick()
-    {
-        while (true)
-        {
-            yield return new WaitForSeconds(1f);
-            count += clickPower;
-            SaveAndRefresh();
-        }
-    }
-private void UpdateCPS()
-    {
-        int cps = bought1 ? clickPower : 0;
-        cpsText.text = cps + " cookies / seconde";
-        cpsText.alignment = TMPro.TextAlignmentOptions.Center;
-    }
-    private void SaveAndRefresh()
-    {
-        PlayerPrefs.SetInt("Count", count);
-        coinText.text = count.ToString();
-    }
-
-    private IEnumerator ClickAnimation()
-    {
-        transform.localScale = originalScale * 1.05f;
-        yield return new WaitForSeconds(0.08f);
-
-        transform.localScale = originalScale;
-        isAnimating = false;
+        Load();
+        UpdateTexts();
     }
 
     private void Update()
     {
-        CountClick();
+        timer += Time.deltaTime;
+
+        if (timer >= 1)
+        {
+            count += cookiesPerSecond;
+            timer -= 1;
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void ClickCookie()
+    {
+        count += clickPower;
+
+        if (GetComponent<AudioSource>() != null)
+            GetComponent<AudioSource>().Play();
+
+        UpdateTexts();
+        Save();
+    }
+
+    public void BuyUpgrade1()
+    {
+        if (count >= 25 && upgrade1 == false)
+        {
+            count -= 25;
+            clickPower *= 2;
+            upgrade1 = true;
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyUpgrade2()
+    {
+        if (count >= 50 && upgrade2 == false)
+        {
+            count -= 50;
+            clickPower *= 2;
+            upgrade2 = true;
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyUpgrade3()
+    {
+        if (count >= 125 && upgrade3 == false)
+        {
+            count -= 125;
+            clickPower *= 2;
+            upgrade3 = true;
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyUpgrade4()
+    {
+        if (count >= 300 && upgrade4 == false)
+        {
+            count -= 300;
+            clickPower *= 2;
+            upgrade4 = true;
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyUpgrade5()
+    {
+        if (count >= 750 && upgrade5 == false)
+        {
+            count -= 750;
+            clickPower *= 2;
+            upgrade5 = true;
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyUpgrade6()
+    {
+        if (count >= 2000 && upgrade6 == false)
+        {
+            count -= 2000;
+            clickPower *= 2;
+            upgrade6 = true;
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyAtari()
+    {
+        if (count >= atariPrice)
+        {
+            count -= atariPrice;
+            atariCount++;
+            cookiesPerSecond += 0.1f;
+            atariPrice = Mathf.CeilToInt(atariPrice * 1.15f);
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyMega()
+    {
+        if (count >= megaPrice)
+        {
+            count -= megaPrice;
+            megaCount++;
+            cookiesPerSecond += 1;
+            megaPrice = Mathf.CeilToInt(megaPrice * 1.15f);
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyPlaystation()
+    {
+        if (count >= playstationPrice)
+        {
+            count -= playstationPrice;
+            playstationCount++;
+            cookiesPerSecond += 5;
+            playstationPrice = Mathf.CeilToInt(playstationPrice * 1.15f);
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyWii()
+    {
+        if (count >= wiiPrice)
+        {
+            count -= wiiPrice;
+            wiiCount++;
+            cookiesPerSecond += 20;
+            wiiPrice = Mathf.CeilToInt(wiiPrice * 1.15f);
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    public void BuyXbox()
+    {
+        if (count >= xboxPrice)
+        {
+            count -= xboxPrice;
+            xboxCount++;
+            cookiesPerSecond += 100;
+            xboxPrice = Mathf.CeilToInt(xboxPrice * 1.15f);
+            UpdateTexts();
+            Save();
+        }
+    }
+
+    private void UpdateTexts()
+    {
+        coinText.text = Mathf.FloorToInt(count).ToString();
+        cpsText.text = cookiesPerSecond.ToString("F1") + " coins/seconds";;
+
+        atariText.text = atariCount.ToString();
+        megaText.text = megaCount.ToString();
+        playstationText.text = playstationCount.ToString();
+        wiiText.text = wiiCount.ToString();
+        xboxText.text = xboxCount.ToString();
+    }
+
+    private void Save()
+    {
+        PlayerPrefs.SetFloat("Count", count);
+        PlayerPrefs.SetFloat("CPS", cookiesPerSecond);
+        PlayerPrefs.SetInt("ClickPower", clickPower);
+
+        PlayerPrefs.SetInt("AtariCount", atariCount);
+        PlayerPrefs.SetInt("MegaCount", megaCount);
+        PlayerPrefs.SetInt("PlaystationCount", playstationCount);
+        PlayerPrefs.SetInt("WiiCount", wiiCount);
+        PlayerPrefs.SetInt("XboxCount", xboxCount);
+
+        PlayerPrefs.SetInt("AtariPrice", atariPrice);
+        PlayerPrefs.SetInt("MegaPrice", megaPrice);
+        PlayerPrefs.SetInt("PlaystationPrice", playstationPrice);
+        PlayerPrefs.SetInt("WiiPrice", wiiPrice);
+        PlayerPrefs.SetInt("XboxPrice", xboxPrice);
+
+        if (upgrade1 == true)
+            PlayerPrefs.SetInt("Upgrade1", 1);
+        else
+            PlayerPrefs.SetInt("Upgrade1", 0);
+
+        if (upgrade2 == true)
+            PlayerPrefs.SetInt("Upgrade2", 1);
+        else
+            PlayerPrefs.SetInt("Upgrade2", 0);
+
+        if (upgrade3 == true)
+            PlayerPrefs.SetInt("Upgrade3", 1);
+        else
+            PlayerPrefs.SetInt("Upgrade3", 0);
+
+        if (upgrade4 == true)
+            PlayerPrefs.SetInt("Upgrade4", 1);
+        else
+            PlayerPrefs.SetInt("Upgrade4", 0);
+
+        if (upgrade5 == true)
+            PlayerPrefs.SetInt("Upgrade5", 1);
+        else
+            PlayerPrefs.SetInt("Upgrade5", 0);
+
+        if (upgrade6 == true)
+            PlayerPrefs.SetInt("Upgrade6", 1);
+        else
+            PlayerPrefs.SetInt("Upgrade6", 0);
+
+        PlayerPrefs.Save();
+    }
+
+    private void Load()
+    {
+        count = PlayerPrefs.GetFloat("Count", 0);
+        cookiesPerSecond = PlayerPrefs.GetFloat("CPS", 0);
+        clickPower = PlayerPrefs.GetInt("ClickPower", 1);
+
+        atariCount = PlayerPrefs.GetInt("AtariCount", 0);
+        megaCount = PlayerPrefs.GetInt("MegaCount", 0);
+        playstationCount = PlayerPrefs.GetInt("PlaystationCount", 0);
+        wiiCount = PlayerPrefs.GetInt("WiiCount", 0);
+        xboxCount = PlayerPrefs.GetInt("XboxCount", 0);
+
+        atariPrice = PlayerPrefs.GetInt("AtariPrice", 15);
+        megaPrice = PlayerPrefs.GetInt("MegaPrice", 100);
+        playstationPrice = PlayerPrefs.GetInt("PlaystationPrice", 500);
+        wiiPrice = PlayerPrefs.GetInt("WiiPrice", 2000);
+        xboxPrice = PlayerPrefs.GetInt("XboxPrice", 10000);
+
+        upgrade1 = PlayerPrefs.GetInt("Upgrade1", 0) == 1;
+        upgrade2 = PlayerPrefs.GetInt("Upgrade2", 0) == 1;
+        upgrade3 = PlayerPrefs.GetInt("Upgrade3", 0) == 1;
+        upgrade4 = PlayerPrefs.GetInt("Upgrade4", 0) == 1;
+        upgrade5 = PlayerPrefs.GetInt("Upgrade5", 0) == 1;
+        upgrade6 = PlayerPrefs.GetInt("Upgrade6", 0) == 1;
     }
 }
