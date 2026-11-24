@@ -35,9 +35,22 @@ public class CountUp : MonoBehaviour
     public TMPro.TMP_Text wiiText;
     public TMPro.TMP_Text xboxText;
 
+    public GameObject atariPrefab;
+    public GameObject megaDrivePrefab;
+    public GameObject ps1Prefab;
+    public GameObject wiiPrefab;
+    public GameObject xboxPrefab;
+
+    public RectTransform atariZone;
+    public RectTransform megaZone;
+    public RectTransform ps1Zone;
+    public RectTransform wiiZone;
+    public RectTransform xboxZone;
+
     private void Start()
     {
         Load();
+        LoadConsoles();
         UpdateTexts();
     }
 
@@ -143,6 +156,7 @@ public class CountUp : MonoBehaviour
         {
             count -= atariPrice;
             atariCount++;
+            SpawnConsole(atariPrefab, atariZone);
             cookiesPerSecond += 0.1f;
             atariPrice = Mathf.CeilToInt(atariPrice * 1.15f);
             UpdateTexts();
@@ -156,6 +170,7 @@ public class CountUp : MonoBehaviour
         {
             count -= megaPrice;
             megaCount++;
+            SpawnConsole(megaDrivePrefab, megaZone);
             cookiesPerSecond += 1;
             megaPrice = Mathf.CeilToInt(megaPrice * 1.15f);
             UpdateTexts();
@@ -169,6 +184,7 @@ public class CountUp : MonoBehaviour
         {
             count -= playstationPrice;
             playstationCount++;
+            SpawnConsole(ps1Prefab, ps1Zone);
             cookiesPerSecond += 5;
             playstationPrice = Mathf.CeilToInt(playstationPrice * 1.15f);
             UpdateTexts();
@@ -182,6 +198,7 @@ public class CountUp : MonoBehaviour
         {
             count -= wiiPrice;
             wiiCount++;
+            SpawnConsole(wiiPrefab, wiiZone);
             cookiesPerSecond += 20;
             wiiPrice = Mathf.CeilToInt(wiiPrice * 1.15f);
             UpdateTexts();
@@ -195,6 +212,7 @@ public class CountUp : MonoBehaviour
         {
             count -= xboxPrice;
             xboxCount++;
+            SpawnConsole(xboxPrefab, xboxZone);
             cookiesPerSecond += 100;
             xboxPrice = Mathf.CeilToInt(xboxPrice * 1.15f);
             UpdateTexts();
@@ -202,10 +220,39 @@ public class CountUp : MonoBehaviour
         }
     }
 
+    private void SpawnConsole(GameObject prefab, RectTransform zone)
+    {
+        GameObject console = Instantiate(prefab, zone);
+
+        float x = Random.Range(-100, 100);
+        float y = Random.Range(-100, 100);
+
+        console.GetComponent<RectTransform>().anchoredPosition =
+            new Vector2(x, y);
+    }
+
+    private void LoadConsoles()
+    {
+        for (int i = 0; i < atariCount; i++)
+            SpawnConsole(atariPrefab, atariZone);
+
+        for (int i = 0; i < megaCount; i++)
+            SpawnConsole(megaDrivePrefab, megaZone);
+
+        for (int i = 0; i < playstationCount; i++)
+            SpawnConsole(ps1Prefab, ps1Zone);
+
+        for (int i = 0; i < wiiCount; i++)
+            SpawnConsole(wiiPrefab, wiiZone);
+
+        for (int i = 0; i < xboxCount; i++)
+            SpawnConsole(xboxPrefab, xboxZone);
+    }
+
     private void UpdateTexts()
     {
         coinText.text = Mathf.FloorToInt(count).ToString();
-        cpsText.text = cookiesPerSecond.ToString("F1") + " coins/seconds";;
+        cpsText.text = cookiesPerSecond.ToString("F1") + " coins/seconds";
 
         atariText.text = atariCount.ToString();
         megaText.text = megaCount.ToString();
