@@ -1,0 +1,564 @@
+fileFormatVersion: 2
+guid: 514938b0ec87b3a41ad5c5f97825d018
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1716661136695623064
+    second: spirte welcome_0
+  - first:
+      213: -69943694087778830
+    second: spirte welcome_1
+  - first:
+      213: 6610844903542154048
+    second: spirte welcome_2
+  - first:
+      213: 8644985843276537524
+    second: spirte welcome_3
+  - first:
+      213: 8962926881551530085
+    second: spirte welcome_4
+  - first:
+      213: 6496710909674246709
+    second: spirte welcome_5
+  - first:
+      213: -7513179831372859806
+    second: spirte welcome_6
+  - first:
+      213: 504897237585431824
+    second: spirte welcome_7
+  - first:
+      213: 8134398910559252844
+    second: spirte welcome_8
+  - first:
+      213: -8927402812829981021
+    second: spirte welcome_9
+  - first:
+      213: -5432761452274248097
+    second: spirte welcome_10
+  - first:
+      213: -6855428199631348724
+    second: spirte welcome_11
+  - first:
+      213: -8160192795916856858
+    second: spirte welcome_12
+  - first:
+      213: 521899689618990324
+    second: spirte welcome_13
+  - first:
+      213: 3762400185614066423
+    second: spirte welcome_14
+  - first:
+      213: -7151255680405615485
+    second: spirte welcome_15
+  - first:
+      213: 823083438421712006
+    second: spirte welcome_16
+  - first:
+      213: 5474180168259595325
+    second: spirte welcome_17
+  - first:
+      213: -4481196249749269609
+    second: spirte welcome_18
+  - first:
+      213: 1976211147530826925
+    second: spirte welcome_19
+  - first:
+      213: -7032743630439697353
+    second: spirte welcome_20
+  - first:
+      213: -298347698164166737
+    second: spirte welcome_21
+  - first:
+      213: 419885406929967893
+    second: spirte welcome_22
+  - first:
+      213: -5286747800002284243
+    second: spirte welcome_23
+  - first:
+      213: -7816727886958845769
+    second: spirte welcome_24
+  - first:
+      213: -8888739428515916935
+    second: spirte welcome_25
+  - first:
+      213: -1389382348611469364
+    second: spirte welcome_26
+  - first:
+      213: -8632661385664684168
+    second: spirte welcome_27
+  - first:
+      213: 7888259215022122484
+    second: spirte welcome_28
+  - first:
+      213: -358566903989477367
+    second: spirte welcome_29
+  - first:
+      213: 6982436614229504059
+    second: spirte welcome_30
+  - first:
+      213: 4372955892183232454
+    second: spirte welcome_31
+  - first:
+      213: -4771331916520015326
+    second: spirte welcome_32
+  - first:
+      213: 216068980698061041
+    second: spirte welcome_33
+  - first:
+      213: -7069477412245773583
+    second: spirte welcome_34
+  - first:
+      213: 5210462394957464289
+    second: spirte welcome_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spirte welcome_0
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 278
+        width: 1333
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89df574653ec2d710800000000000000
+      internalID: 1716661136695623064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_1
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 276
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd8e9fa492870ff0800000000000000
+      internalID: -69943694087778830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_2
+      rect:
+        serializedVersion: 2
+        x: 2337
+        y: 247
+        width: 1755
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043e4dcf9607ebb50800000000000000
+      internalID: 6610844903542154048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_3
+      rect:
+        serializedVersion: 2
+        x: 4357
+        y: 188
+        width: 2074
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be57c442d829f770800000000000000
+      internalID: 8644985843276537524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_4
+      rect:
+        serializedVersion: 2
+        x: 6674
+        y: 247
+        width: 1751
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568bdaad286b26c70800000000000000
+      internalID: 8962926881551530085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_5
+      rect:
+        serializedVersion: 2
+        x: 9081
+        y: 278
+        width: 1328
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532d98bb624f82a50800000000000000
+      internalID: 6496710909674246709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_6
+      rect:
+        serializedVersion: 2
+        x: 9513
+        y: 276
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2663469ffb2dbb790800000000000000
+      internalID: -7513179831372859806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_7
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 244
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d0b5ecc51c10700800000000000000
+      internalID: 504897237585431824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_8
+      rect:
+        serializedVersion: 2
+        x: 7237
+        y: 244
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61753516b033e070800000000000000
+      internalID: 8134398910559252844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_9
+      rect:
+        serializedVersion: 2
+        x: 3730
+        y: 228
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6227ee07e7b1480800000000000000
+      internalID: -8927402812829981021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_10
+      rect:
+        serializedVersion: 2
+        x: 8063
+        y: 228
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5612cf3e34fa94b0800000000000000
+      internalID: -5432761452274248097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_11
+      rect:
+        serializedVersion: 2
+        x: 5026
+        y: 180
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c17c1cf50acd0a0800000000000000
+      internalID: -6855428199631348724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_12
+      rect:
+        serializedVersion: 2
+        x: 5360
+        y: 186
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e19cacf2eb21ce80800000000000000
+      internalID: -8160192795916856858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spirte welcome_13
+      rect:
+        serializedVersion: 2
+        x: 6005
+        y: 164
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f46028a0092e3700800000000000000
+      internalID: 521899689618990324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 26614e7dfd73896d3a46f2c300c5fca5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      spirte welcome_0: 1716661136695623064
+      spirte welcome_1: -69943694087778830
+      spirte welcome_10: -5432761452274248097
+      spirte welcome_11: -6855428199631348724
+      spirte welcome_12: -8160192795916856858
+      spirte welcome_13: 521899689618990324
+      spirte welcome_2: 6610844903542154048
+      spirte welcome_3: 8644985843276537524
+      spirte welcome_4: 8962926881551530085
+      spirte welcome_5: 6496710909674246709
+      spirte welcome_6: -7513179831372859806
+      spirte welcome_7: 504897237585431824
+      spirte welcome_8: 8134398910559252844
+      spirte welcome_9: -8927402812829981021
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
